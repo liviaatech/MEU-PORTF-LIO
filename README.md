@@ -8,7 +8,7 @@
   Neste repositório, segue-se portanto a minha participação em todos os Projetos Integradores desenvolvidos no curso, com registros de minha função, o que foi desenvolvido e minhas experiências:
 
 
-  # PROJETOS INTEGRADORES
+  # PROJETOS INTEGRADORES :hammer_and_wrench:
   
   | #N°| COLABORAÇÃO | TEMA |FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
   |----|-------------|-------|--------------|---------|------------------|
@@ -19,7 +19,7 @@
 
 
 
-# DETALHAMENTOS
+# DETALHAMENTOS :link:
 -----------------------------------------------------------------------------------------------------------------------------
 **#1. API- Secretária de Desenvolvimento Econômico**
 
@@ -60,7 +60,7 @@
  - Auxiliar na limpeza dos códigos da base de dados de importação e exportação.
  - Revisão do relatório de cada sprint no Word.
 
-# Como foi minha experiência?
+# :speech_balloon: Como foi minha experiência?
 
    Como meu primeiro Projeto Integrador, meu primeiro semestre em uma faculdade de exatas e com o contato com ferramentas técnicas de nichos mais específicos, enfrentei diversas dificuldades, tais como me familiarizar com elas e compreender suas aplicações no contexto de logística e produção do projeto. Todavia, com a separação das tarefas realizadas, pude me desenvolver com maior autonomia nos setores respectivos à escrita.
    
@@ -103,7 +103,7 @@
  - Acompnhamento, liderança e direcionamento de todas as fases e produções de todas as membros.
  - Avaliação de cada integrante baseados nos critérios de proatividade, autonomia, colaboração e entrega de resultados.
 
-#  Como foi minha experiência?
+#  :speech_balloon: Como foi minha experiência?
 
   Sendo o primeiro Projeto Integrador com cargo de liderança, tive inseguranças quanto a minha gestão, especialmente num grupo menor com integrantes que precisavam de maior auxílio. Entretanto, ao seguir o método ágil, o projeto pode se desenvolver, com altos e baixos mas com a persistência e sede por aprender. Felizmente foi possível concluir o trabalho na data determinada e com o máximo que poderíamos entregar com base em nossas habilidades e conhecimentos.
 
