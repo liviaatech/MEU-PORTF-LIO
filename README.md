@@ -18,7 +18,7 @@
 -----------------------------------------------------------------------------------------------------------------------------
 **#1. API- Secretária de Desenvolvimento Econômico**
 
- Aprendizagem por Projeto Integrador (API) . 1° Semestre 2026
+ *Aprendizagem por Projeto Integrador (API) . 1° Semestre 2026*
 
 ➜ Status: Concluído em (26/11/2026), com apresentação na Feira de Soluções em ()
 
@@ -26,7 +26,7 @@
 
 ➜ Problema/Pergunta: Compreender o comércio exterior e sei la tenho que ver mais depois.
 ➜ Solução: Painel em Power BI com dashboards interativos que visualizam os maiores municipios paulistas.
- ➜ Como **Team Member** de uma equipe de **oito integrantes**, estive responsável por:
+➜ Como **Team Member** de uma equipe de **oito integrantes**, estive responsável por:
  - Preencher e atualizar o Minimum Viable Product (MVP) de todas as Sprints do projeto.
  - Auxiliar na limpeza dos códigos da base de dados de importação e exportação.
  - Revisão do relatório de cada sprint no Word.
@@ -40,3 +40,22 @@
    Como competências intrapessoais e interpessoais, aprendi que é preciso construir confiança numa equipe, de modo que suas entregas possam ser de boa qualidade e que a presença é necessária para que haja sintonia no time. Não basta se compremeter oralmente, mas acima de tudo produzindo conforme às expectativas dos superiores. Além disso, compreender suas dificuldades e ser vulnerável é um passo importante para que não ocorra a falta de comprometimento e fuga da responsabilidade do que te foi destinado. Um funcionário com dificuldades pode se aperfeiçoar, um funcionário fantasma passa a ser somente uma cadeira vazia. Portanto, a omissão é uma skill gap que é capaz de afetar um conjunto inteiro.
 
 -----------------------------------------------------------------------------------------------------------------------------
+**#2. API- Observatório Nacional de Segurança Viária (ONSV)**
+
+ *Aprendizagem por Projeto Integrador (API) . 2° Semestre 2026*
+
+➜ Status: Concluído em (26/11/2026), com apresentação na Feira de Soluções em (03/12/2026)
+
+➜ Cliente: Observatório Nacional de Segurança Viária (ONSV)
+
+➜ Problema/Pergunta:Criar uma ferramenta em Power Bi interativa que respondesse às cinco principais perguntas redigidas pelo próprio cliente com respeito aos sinistros em veículos pesados, tais como:
+> "Quais a taxa de mortalidade por 100 mil habitantes nos estados brasileiros?"
+> "Existe correlação entre o crescimento de frota de veículos pesados e aumento de sinistros fatais?"
+> "Quais estados têm maior taxa de letalidade envolvendo veículos pesados?"
+> "Como os indicadores de segurança viária evoluíram de 2015 a 2025?"
+> " Há variação significativa nos sinistros envolvendo veículos pesados por região do país?"
+➜ Solução: 
+➜ Como **Scrum Master** de uma equipe de **quatro integrantes**, estive responsável por:
+ - Preencher e atualizar o Minimum Viable Product (MVP) de todas as Sprints do projeto.
+ - Auxiliar na limpeza dos códigos da base de dados de importação e exportação.
+ - Revisão do relatório de cada sprint no Word.
