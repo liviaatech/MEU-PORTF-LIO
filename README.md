@@ -29,14 +29,15 @@
 ➜ Desafio Proposto: Desenvolver uma plataforma BI, que permita visualizar informações sobre o desempenho de municípios do Estado de São Paulo no comércio exterior, com base nos dados abertos do Ministério do Desenvolvimento, Indústria, Comércio e Serviços. Desta forma, essa ferramenta fornecerá aos tomadores de decisão dados claros e acessíveis, permitindo a identificação de municípios que estejam em ascensão, estagnação ou declínio no mercado internacional. 
  ***O projeto deveria contemplar as seguintes questões para análise se possível fosse:***
  > •	Análise Comparativa Regional: Como o desempenho comercial de um município paulista se compara ao de outros vizinhos ou de porte semelhante?
+> 
 > Identificação de Mercados Emergentes: Quais países têm aumentado a importação/exportação de produtos específicos?
-•	Impacto de Políticas Econômicas: Como mudanças em políticas tarifárias ou acordos comerciais puderam afetar as exportações e importações?
-•	Diversificação de Produtos: Os municípios paulistas concentram suas exportações/importações em poucos produtos ou apresentam uma pauta diversificada?
-•	Análise de Vias de Transporte: Quais são as principais vias de transporte utilizadas para escoar exportações e receber importações? Como isso afeta os custos e a eficiência logística?
-•	Estudo de Sazonalidade: Existem padrões sazonais nas exportações/importações de determinados produtos? Como as empresas locais lidam com essas variações?
-•	Mapeamento de Cadeias Produtivas: Quem são as principais cadeias produtivas relacionadas às exportações e importações?
-•	Análise de Risco: Quais os riscos associados à dependência de mercados específicos ou de poucos parceiros comerciais?
-•	Projeções Futuras: Com base em tendências históricas, quais são as projeções para o desempenho comercial dos municípios nos próximos anos?
+>•	Impacto de Políticas Econômicas: Como mudanças em políticas tarifárias ou acordos comerciais puderam afetar as exportações e importações?
+>•	Diversificação de Produtos: Os municípios paulistas concentram suas exportações/importações em poucos produtos ou apresentam uma pauta diversificada?
+>•	Análise de Vias de Transporte: Quais são as principais vias de transporte utilizadas para escoar exportações e receber importações? Como isso afeta os custos e a eficiência logística?
+>•	Estudo de Sazonalidade: Existem padrões sazonais nas exportações/importações de determinados produtos? Como as empresas locais lidam com essas variações?
+>•	Mapeamento de Cadeias Produtivas: Quem são as principais cadeias produtivas relacionadas às exportações e importações?
+>•	Análise de Risco: Quais os riscos associados à dependência de mercados específicos ou de poucos parceiros comerciais?
+>•	Projeções Futuras: Com base em tendências históricas, quais são as projeções para o desempenho comercial dos municípios nos próximos anos?
 
 ➜ Solução: Painel em Power BI com dashboards interativos que visualizam os maiores municipios paulistas.
 
