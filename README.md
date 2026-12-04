@@ -11,8 +11,7 @@
   
   | #N°| COLABORAÇÃO | TEMA |FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
   |----|-------------|-------|--------------|---------|------------------|
-  | 1  | Secretaria de Desenvolvimento Econômico | Acompanhamento do Desempenho 
-  de Municípios do Estado de São Paulo| 
+  | 1  | Secretaria de Desenvolvimento Econômico | Acompanhamento do Desempenho de Municípios do Estado de São Paulo| Team Member | 1° Semestre | Google Collab, GitHub, Word |
 
 # DETALHAMENTOS
 -----------------------------------------------------------------------------------------------------------------------------
