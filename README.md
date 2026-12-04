@@ -16,7 +16,7 @@
 
 ### DETALHAMENTOS
 --------------------------------------------------------------------------------------------------------------------------------
-#1. API- Secretária de Desenvolvimento Econômico
+**#1. API- Secretária de Desenvolvimento Econômico**
 
  Aprendizagem por Projeto Integrador (API) . 1° Semestre 2026
 
@@ -32,4 +32,9 @@
  - Revisão do relatório de cada sprint no Word.
 
 # Como foi minha experiência?
-  
+
+   Como meu primeiro Projeto Integrador, meu primeiro semestre em uma faculdade de exatas e com o contato com ferramentas técnicas de nichos mais específicos, enfrentei diversas dificuldades, tais como me familiarizar com elas e compreender suas aplicações no contexto de logística e produção do projeto. Todavia, com a separação das tarefas realizadas, pude me desenvolver com maior autonomia nos setores respectivos à escrita.
+   
+   Enquanto Team Member, procurei estar sempre em contato com as demais membros, com foco nas Produt Owner e Scrum Master, na busca por esclarecer as dúvidas surgidas no decorrer do trabalho, auxiliar no que estava ao meu alcance e conseguir filtrar as informações e análises obtidas nos MVPs. O contato com MVPs por meio do GitHub me permitiu compreender como algumas empresas e operadores de àreas de exatas encontram seus desenvolvedores a distância, ao mesmo tempo que me capacitou a observar e clarear as informações antes unidas em um longo texto de maneira mais eficiente.
+
+   Como competências intrapessoais e interpessoais, aprendi que é preciso construir confiança numa equipe, de modo que suas entregas possam ser de boa qualidade e que a presença é necessária para que haja sintonia no time. Não basta se compremeter oralmente, mas acima de tudo produzindo conforme às expectativas dos superiores. Além disso, compreender suas dificuldades e ser vulnerável é um passo importante para que não ocorra a falta de comprometimento e fuga da responsabilidade do que te foi destinado. Um funcionário com dificuldades pode se aperfeiçoar, um funcionário fantasma passa a ser somente uma cadeira vazia. Portanto, a omissão é uma skill gap que é capaz de afetar um conjunto inteiro.
