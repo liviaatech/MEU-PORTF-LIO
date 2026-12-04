@@ -1,2 +1,11 @@
-# PORTF-LIO
- Repositório utilizado como Portfólio que evidencie todos os projetos realizados ao longo do curso de Logística.
+# OIE, EU SOU A LIVIA! :hibiscus:
+  Estudante do 2° semestre de Logística na Faculdade de Tecnologia(FATEC) de São José dos Campos.
+  Acredito que a logística é fundamental para compreender aspectos econômicos e sociais do nosso cotidiano antes invisibilizados. Nesta ótica, busco aprofundamento e refinamento de minha integração enquanto estudante da àrea, sendo uma jovem comunicativa e produtiva, confiando também na educação como a força maior para o crescimento social e intrapeessoal!
+  Na FATEC, os estudantes desenvolvem todos os semestres  os chamados "Projetos Integradores", conhecidos popularmente como APIs, unindo a prática com a teoria ensinada em sala de aula, reforçando a práxis como pilar essencial para a inserção de futuros bons profissionais no mercado de trabalho.
+ 
+  Neste repositório, segue-se portanto a minha participação em todos os Projetos Integradores desenvolvidos no curso, com registros de minha função, o que foi desenvolvido e minhas experiências:
+
+  # PROJETOS INTEGRADORES:
+  
+  | #N°| PROJETO E TEMA  | FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
+  | 1  | Secretária de Educação | 
