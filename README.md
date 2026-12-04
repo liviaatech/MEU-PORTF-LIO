@@ -10,4 +10,4 @@
   
   | #N°| PROJETO E TEMA  | FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
   |----|-----------------|---------------------|---------|-------------|
-  |  1 | Secretária de Educação | 
+  |  1 | Secretária de Desenvolvimento Econômico | 
