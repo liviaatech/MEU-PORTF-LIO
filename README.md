@@ -1,7 +1,7 @@
 # OIE, EU SOU A LIVIA! :hibiscus:
   Estudante do 2° semestre de Logística na Faculdade de Tecnologia(FATEC) de São José dos Campos.
   
-  Acredito que a logística é fundamental para compreender aspectos econômicos e sociais do nosso cotidiano antes invisibilizados. Nesta ótica, busco aprofundamento e refinamento de minha integração enquanto estudante da àrea, sendo uma jovem comunicativa e produtiva, confiando também na educação como a força maior para o crescimento social e intrapeessoal!
+  Acredito que a logística é fundamental para compreender aspectos econômicos e sociais do nosso cotidiano antes invisibilizados. Nesta ótica, busco aprofundamento e refinamento de minha integração enquanto estudante da àrea, sendo uma jovem comunicativa e produtiva, confiando também na educação como a força maior para o crescimento social e intrapessoal!
   
   Na FATEC, os estudantes desenvolvem todos os semestres  os chamados "Projetos Integradores", conhecidos popularmente como APIs, em colaboração com grandes instituições, unindo a prática com a teoria ensinada em sala de aula, reforçando a práxis como pilar essencial para a inserção de futuros bons profissionais no mercado de trabalho.
  
@@ -20,12 +20,14 @@
 
  *Aprendizagem por Projeto Integrador (API) . 1° Semestre 2026*
 
-➜ Status: Concluído em (26/11/2026), com apresentação na Feira de Soluções em ()
+➜ Status: Concluído em (26/11/2026), com apresentação na Feira de Soluções em (25/06/2026)
 
 ➜ Cliente: CADI e Secretaria de Desenvolvimento Econômico de São José dos Campos.
 
-➜ Problema/Pergunta: Compreender o comércio exterior e sei la tenho que ver mais depois.
+➜ Problema/Pergunta: Desenvolver uma plataforma BI, que permita visualizar informações sobre o desempenho de municípios do Estado de São Paulo no comércio exterior, com base nos dados abertos do Ministério do Desenvolvimento, Indústria, Comércio e Serviços. 
+
 ➜ Solução: Painel em Power BI com dashboards interativos que visualizam os maiores municipios paulistas.
+
 ➜ Como **Team Member** de uma equipe de **oito integrantes**, estive responsável por:
  - Preencher e atualizar o Minimum Viable Product (MVP) de todas as Sprints do projeto.
  - Auxiliar na limpeza dos códigos da base de dados de importação e exportação.
@@ -59,7 +61,8 @@
 
 > " Há variação significativa nos sinistros envolvendo veículos pesados por região do país?"
 
-➜ Solução: Desenvolvimento de uma ferramenta em Power BI contendo dashboards interativos que seja capaz de tornar os dados em gráficos mais claros, correlacionando as informações adquiridas, analisadas e descobertas 
+➜ Solução: Desenvolvimento de uma ferramenta em Power BI contendo dashboards interativos que seja capaz de tornar os dados em gráficos mais claros, correlacionando as informações adquiridas, analisadas e descobertas.
+
 ➜ Como **Scrum Master** de uma equipe de **quatro integrantes**, estive responsável por:
  - Escrever todos os relatórios do desenvolvimento de todas as Sprints.
  - Separar as tarefas de cada membro.
