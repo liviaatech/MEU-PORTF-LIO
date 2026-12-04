@@ -14,7 +14,7 @@
   |  1 | Secretária de Desenvolvimento Econômico | Team Member | 1 ° Semestre| GitHub, Word e Google Collab|
   | 2  | Observatório Nacional de Segurança Viária | Scrum Master | 2° Semestre | Canva, Google Collab, Word, GitHub|
 
-# DETALHAMENTOS
+### DETALHAMENTOS
 --------------------------------------------------------------------------------------------------------------------------------
 #1. API- Secretária de Desenvolvimento Econômico
 
@@ -30,5 +30,6 @@
  - Preencher e atualizar o Minimum Viable Product (MVP) de todas as Sprints do projeto.
  - Auxiliar na limpeza dos códigos da base de dados de importação e exportação.
  - Revisão do relatório de cada sprint no Word.
- - 
+
+# Como foi minha experiência?
   
