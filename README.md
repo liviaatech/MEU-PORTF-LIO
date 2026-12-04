@@ -50,10 +50,15 @@
 
 ➜ Problema/Pergunta:Criar uma ferramenta em Power Bi interativa que respondesse às cinco principais perguntas redigidas pelo próprio cliente com respeito aos sinistros em veículos pesados, tais como:
 > "Quais a taxa de mortalidade por 100 mil habitantes nos estados brasileiros?"
+
 > "Existe correlação entre o crescimento de frota de veículos pesados e aumento de sinistros fatais?"
+
 > "Quais estados têm maior taxa de letalidade envolvendo veículos pesados?"
+
 > "Como os indicadores de segurança viária evoluíram de 2015 a 2025?"
+
 > " Há variação significativa nos sinistros envolvendo veículos pesados por região do país?"
+
 ➜ Solução: 
 ➜ Como **Scrum Master** de uma equipe de **quatro integrantes**, estive responsável por:
  - Preencher e atualizar o Minimum Viable Product (MVP) de todas as Sprints do projeto.
