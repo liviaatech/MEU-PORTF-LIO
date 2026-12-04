@@ -21,7 +21,7 @@
 
 # DETALHAMENTOS :link:
 -----------------------------------------------------------------------------------------------------------------------------
-**#1. API- Secretária de Desenvolvimento Econômico**
+**#1. API- Secretária de Desenvolvimento Econômico** 💰
 
  *Aprendizagem por Projeto Integrador (API) . 1° Semestre 2026*
 
@@ -69,7 +69,7 @@
    Como competências intrapessoais e interpessoais, aprendi que é preciso construir confiança numa equipe, de modo que suas entregas possam ser de boa qualidade e que a presença é necessária para que haja sintonia no time. Não basta se compremeter oralmente, mas acima de tudo produzindo conforme às expectativas dos superiores. Além disso, compreender suas dificuldades e ser vulnerável é um passo importante para que não ocorra a falta de comprometimento e fuga da responsabilidade do que te foi destinado. Um funcionário com dificuldades pode se aperfeiçoar, um funcionário fantasma passa a ser somente uma cadeira vazia. Portanto, a omissão é uma skill gap que é capaz de afetar um conjunto inteiro.
 
 -----------------------------------------------------------------------------------------------------------------------------
-**#2. API- Observatório Nacional de Segurança Viária (ONSV)**
+**#2. API- Observatório Nacional de Segurança Viária (ONSV)** :car:
 
  *Aprendizagem por Projeto Integrador (API) . 2° Semestre 2026*
 
