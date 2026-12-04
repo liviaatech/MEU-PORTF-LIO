@@ -9,9 +9,10 @@
 
   # PROJETOS INTEGRADORES:
   
-  | #N°| PROJETO E TEMA  | FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
+  | #N°| COLABORAÇÃO | TEMA |FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
   |----|-----------------|---------------------|---------|-------------|
-  |  1 | Secretária de Desenvolvimento Econômico | Team Member | 1 ° Semestre| GitHub, Word e Google Collab|
+  |  1 | Secretária de Desenvolvimento Econômico | Acompanhamento do Desempenho de Municípios do Estado de SP
+Estatísticas de Comércio Exterior em Dados Abertos — Ministério do Desenvolvimento, Indústria, Comércio e Serviços|  Team Member | 1 ° Semestre| GitHub, Word e Google Collab|
   | 2  | Observatório Nacional de Segurança Viária | Scrum Master | 2° Semestre | Canva, Google Collab, Word, GitHub|
 
 # DETALHAMENTOS
