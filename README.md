@@ -72,7 +72,9 @@
 
 ➜ Cliente: Observatório Nacional de Segurança Viária (ONSV)
 
-➜ Desafio Proposto:Criar uma ferramenta em Power Bi interativa que respondesse às cinco principais perguntas redigidas pelo próprio cliente com respeito aos sinistros em veículos pesados, tais como:
+➜ Desafio Proposto: Desenvolver uma ferramenta de Business Intelligence para analisar os indicadores de sinistralidade no trânsito com foco em veículos pesados. O sistema deveria apresentar métricas por estado e nacionalmente, como: mortalidade, severidade dos sinistros, frota, população, uso de motocicletas, entre outros. O projeto deveria apresentar uma análise dos pontos de paradas de descanso e a distância entre esses pontos e a localização dos sinistros envolvendo veículos pesados.
+
+ ***Respondendo as perguntas como:***
 > - "Quais a taxa de mortalidade por 100 mil habitantes nos estados brasileiros?"
 
 > - "Existe correlação entre o crescimento de frota de veículos pesados e aumento de sinistros fatais?"
