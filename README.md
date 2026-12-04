@@ -68,9 +68,11 @@
 
  *Aprendizagem por Projeto Integrador (API) . 2° Semestre 2026*
 
-➜ Status: Concluído em (26/11/2026), com apresentação na Feira de Soluções em (03/12/2026)
+➜ Status: Concluído em (26/11/2026), com apresentação na Feira de Soluções em (03/12/2026).
 
-➜ Cliente: Observatório Nacional de Segurança Viária (ONSV)
+➜ Cliente: Observatório Nacional de Segurança Viária (ONSV).
+
+➜ Tema do Projeto: Análise Integrada de Segurança Viária no Brasil: Sinistros com veiculos pesados em autoestradas.
 
 ➜ Desafio Proposto: Desenvolver uma ferramenta de Business Intelligence para analisar os indicadores de sinistralidade no trânsito com foco em veículos pesados. O sistema deveria apresentar métricas por estado e nacionalmente, como: mortalidade, severidade dos sinistros, frota, população, uso de motocicletas, entre outros. O projeto deveria apresentar uma análise dos pontos de paradas de descanso e a distância entre esses pontos e a localização dos sinistros envolvendo veículos pesados.
 
