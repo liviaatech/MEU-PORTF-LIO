@@ -32,7 +32,7 @@
  
  > - **Análise Comparativa Regional:** Como o desempenho comercial de um município paulista se compara ao de outros vizinhos ou de porte semelhante?
 >    
-> **Identificação de Mercados Emergentes:** Quais países têm aumentado a importação/exportação de produtos específicos?
+> - **Identificação de Mercados Emergentes:** Quais países têm aumentado a importação/exportação de produtos específicos?
 > 
 > - **Impacto de Políticas Econômicas:** Como mudanças em políticas tarifárias ou acordos comerciais puderam afetar as exportações e importações?
 > 
