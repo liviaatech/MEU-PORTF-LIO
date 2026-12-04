@@ -27,9 +27,9 @@
 ➜ Tema do Projeto: Acompanhamento dos Resultados de Exportação e Importação com Foco no Comparativo entre Estados da Federação e de Municípios no Estado de SP
 
 ➜ Desafio Proposto: Desenvolver uma plataforma BI, que permita visualizar informações sobre o desempenho de municípios do Estado de São Paulo no comércio exterior, com base nos dados abertos do Ministério do Desenvolvimento, Indústria, Comércio e Serviços. Desta forma, essa ferramenta fornecerá aos tomadores de decisão dados claros e acessíveis, permitindo a identificação de municípios que estejam em ascensão, estagnação ou declínio no mercado internacional. 
- O projeto deveria contemplar as seguintes questões para análise se possível fosse:
+ ***O projeto deveria contemplar as seguintes questões para análise se possível fosse:***
  > •	Análise Comparativa Regional: Como o desempenho comercial de um município paulista se compara ao de outros vizinhos ou de porte semelhante?
-•	Identificação de Mercados Emergentes: Quais países têm aumentado a importação/exportação de produtos específicos?
+> Identificação de Mercados Emergentes: Quais países têm aumentado a importação/exportação de produtos específicos?
 •	Impacto de Políticas Econômicas: Como mudanças em políticas tarifárias ou acordos comerciais puderam afetar as exportações e importações?
 •	Diversificação de Produtos: Os municípios paulistas concentram suas exportações/importações em poucos produtos ou apresentam uma pauta diversificada?
 •	Análise de Vias de Transporte: Quais são as principais vias de transporte utilizadas para escoar exportações e receber importações? Como isso afeta os custos e a eficiência logística?
