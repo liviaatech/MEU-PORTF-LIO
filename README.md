@@ -14,6 +14,13 @@
   | 1  | Secretaria de Desenvolvimento Econômico | Acompanhamento do Desempenho de Municípios do Estado de São Paulo| Team Member | 1° Semestre | Google Collab, GitHub, Word |
   | 2 | Observatório Nacional de Segurança Viária | Análise Integrada de Segurança Viária no Brasil: Sinistros com veiculos pesados em autoestradas | Scrum Master | 2° Semestre | Google Collab, Canva, Word, GitHub | 
 
+  
+| #N° | COLABORAÇÃO | TEMA | FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Secretaria de Desenvolvimento Econômico | [Acompanhamento do Desempenho de Municípios do Estado de São Paulo](https://github.com) | Team Member | 1° Semestre | Google Collab, GitHub, Word |
+| 2 | Observatório Nacional de Segurança Viária | [Análise Integrada de Segurança Viária no Brasil: Sinistros com veiculos pesados em autoestradas](https://github.com) | Scrum Master | 2° Semestre | Google Collab, Canva, Word, GitHub |
+
+
 # DETALHAMENTOS
 -----------------------------------------------------------------------------------------------------------------------------
 **#1. API- Secretária de Desenvolvimento Econômico**
