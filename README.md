@@ -12,7 +12,7 @@
   | #N°| COLABORAÇÃO | TEMA |FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
   |----|-------------|-------|--------------|---------|------------------|
   | 1  | Secretaria de Desenvolvimento Econômico | Acompanhamento do Desempenho de Municípios do Estado de São Paulo| Team Member | 1° Semestre | Google Collab, GitHub, Word |
-  | 2 | Observatório Nacional de Segurança Viária | Análise Integrada de Segurança Viária no Brasil: Sinistros com veiculos pesados em autoestradas | Scrum Master | 2° Semestre | Google Collab, Canva, Word, GitHub |  [meu outro projeto](https://github.com).
+  | 2 | Observatório Nacional de Segurança Viária | Análise Integrada de Segurança Viária no Brasil: Sinistros com veiculos pesados em autoestradas | Scrum Master | 2° Semestre | Google Collab, Canva, Word, GitHub |  [TESTE](https://github.com).
 
 
 # DETALHAMENTOS
