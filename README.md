@@ -11,4 +11,4 @@
   | #N°| PROJETO E TEMA  | FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
   |----|-----------------|---------------------|---------|-------------|
   |  1 | Secretária de Desenvolvimento Econômico | Team Member | 1 ° Semestre| GitHub, Word e Google Collab|
-  |----|-----------------------------------------|-------------|-------------|-----------------------------|
+  | 2  | Observatório Nacional de Segurança Viária | Scrum Master | 2° Semestre | Canva, Google Collab, Word, GitHub|
