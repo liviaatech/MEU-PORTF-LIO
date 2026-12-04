@@ -73,15 +73,15 @@
 ➜ Cliente: Observatório Nacional de Segurança Viária (ONSV)
 
 ➜ Desafio Proposto:Criar uma ferramenta em Power Bi interativa que respondesse às cinco principais perguntas redigidas pelo próprio cliente com respeito aos sinistros em veículos pesados, tais como:
-> "Quais a taxa de mortalidade por 100 mil habitantes nos estados brasileiros?"
+> - "Quais a taxa de mortalidade por 100 mil habitantes nos estados brasileiros?"
 
-> "Existe correlação entre o crescimento de frota de veículos pesados e aumento de sinistros fatais?"
+> - "Existe correlação entre o crescimento de frota de veículos pesados e aumento de sinistros fatais?"
 
-> "Quais estados têm maior taxa de letalidade envolvendo veículos pesados?"
+> - "Quais estados têm maior taxa de letalidade envolvendo veículos pesados?"
 
-> "Como os indicadores de segurança viária evoluíram de 2015 a 2025?"
+> - "Como os indicadores de segurança viária evoluíram de 2015 a 2025?"
 
-> " Há variação significativa nos sinistros envolvendo veículos pesados por região do país?"
+> - " Há variação significativa nos sinistros envolvendo veículos pesados por região do país?"
 
 ➜ Solução: Desenvolvimento de uma ferramenta em Power BI contendo dashboards interativos que seja capaz de tornar os dados em gráficos mais claros, correlacionando as informações adquiridas, analisadas e descobertas.
 
