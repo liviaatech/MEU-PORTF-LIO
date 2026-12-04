@@ -16,4 +16,9 @@
 
 # DETALHAMENTOS
 --------------------------------------------------------------------------------------------------------------------------------
-1. API- Secretária de Desenvolvimento Econômico
+#1. API- Secretária de Desenvolvimento Econômico
+
+ Aprendizagem por Projeto Integrador (API) . 1° Semestre 2026
+
+ ➜ Status: Concluído em (26/11/2026), com apresentação na Feira de Soluções em (
+ ➜ Cliente: CADI e Secretaria de Desenvolvimento Econômico de São José dos Campos.
