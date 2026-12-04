@@ -10,7 +10,9 @@
   # PROJETOS INTEGRADORES:
   
   | #N°| COLABORAÇÃO | TEMA |FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
-  |----|-------------|-------|--------------|---------|-------------|
+  |----|-------------|-------|--------------|---------|------------------|
+  | 1  | Secretaria de Desenvolvimento Econômico | Acompanhamento do Desempenho 
+  de Municípios do Estado de São Paulo| 
 
 # DETALHAMENTOS
 -----------------------------------------------------------------------------------------------------------------------------
@@ -22,7 +24,7 @@
 
 ➜ Cliente: CADI/SIDE e Secretaria de Desenvolvimento Econômico de São José dos Campos.
 
-➜ Tema do Projeto: Acompanhamento dos Resultados de Exportação e Importação com Foco no Comparativo entre Estados da Federação e de Municípios no Estado de SP
+➜ Tema do Projeto: Acompanhamento do Desempenho de Municípios do Estado de SP: Estatísticas de Comércio Exterior em Dados Abertos — Ministério do Desenvolvimento, Indústria, Comércio e Serviços.
 
 ➜ Desafio Proposto: Desenvolver uma plataforma BI, que permita visualizar informações sobre o desempenho de municípios do Estado de São Paulo no comércio exterior, com base nos dados abertos do Ministério do Desenvolvimento, Indústria, Comércio e Serviços. Desta forma, essa ferramenta fornecerá aos tomadores de decisão dados claros e acessíveis, permitindo a identificação de municípios que estejam em ascensão, estagnação ou declínio no mercado internacional. 
 
