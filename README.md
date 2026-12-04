@@ -12,7 +12,7 @@
   | #N°| COLABORAÇÃO | TEMA |FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
   |----|-------------|-------|--------------|---------|------------------|
   | 1  | [Secretaria de Desenvolvimento Econômico](https://github.com/AmandaReis21/ProjetoIntegrador-1-Semestre/tree/main)| Acompanhamento do Desempenho de Municípios do Estado de São Paulo| Team Member | 1° Semestre | Google Collab, GitHub, Word |
-  | 2 | [Observatório Nacional de Segurança Viária] ()| Análise Integrada de Segurança Viária no Brasil: Sinistros com veiculos pesados em autoestradas | Scrum Master | 2° Semestre | Google Collab, Canva, Word, GitHub | 
+  | 2 | [Observatório Nacional de Segurança Viária] (https://github.com/liviaatech/ROTAMOVE-API-2-SEMESTRE)| Análise Integrada de Segurança Viária no Brasil: Sinistros com veiculos pesados em autoestradas | Scrum Master | 2° Semestre | Google Collab, Canva, Word, GitHub | 
 
   
 
