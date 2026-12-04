@@ -10,4 +10,5 @@
   
   | #N°| PROJETO E TEMA  | FUNÇÃO DESEMPENHADA | PERÍODO | FERRAMENTAS |
   |----|-----------------|---------------------|---------|-------------|
-  |  1 | Secretária de Desenvolvimento Econômico | 
+  |  1 | Secretária de Desenvolvimento Econômico | Team Member | 1 ° Semestre| GitHub, Word e Google Collab|
+  |----|-----------------------------------------|-------------|-------------|-----------------------------|
