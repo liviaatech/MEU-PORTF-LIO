@@ -1,4 +1,4 @@
-# OIE, EU SOU A LIVIA! :hibiscus:
+# Oie, meu nome é Livia! :hibiscus:
   Estudante do 2° semestre de Logística na Faculdade de Tecnologia(FATEC) de São José dos Campos.
   
   Acredito que a logística é fundamental para compreender aspectos econômicos e sociais do nosso cotidiano antes invisibilizados. Nesta ótica, busco aprofundamento e refinamento de minha integração enquanto estudante da àrea, sendo uma jovem comunicativa e produtiva, confiando também na educação como a força maior para o crescimento social e intrapessoal!
