@@ -68,3 +68,13 @@
  - Acompanhamento e revisão do MVP da Sprint III.
  - Acompnhamento, liderança e direcionamento de todas as fases e produções de todas as membros.
  - Avaliação de cada integrante baseados nos critérios de proatividade, autonomia, colaboração e entrega de resultados.
+
+#  Como foi minha experiência?
+
+  Sendo o primeiro Projeto Integrador com cargo de liderança, tive inseguranças quanto a minha gestão, especialmente num grupo menor com integrantes que precisavam de maior auxílio. Entretanto, ao seguir o método ágil, o projeto pode se desenvolver, com altos e baixos mas com a persistência e sede por aprender. Felizmente foi possível concluir o trabalho na data determinada e com o máximo que poderíamos entregar com base em nossas habilidades e conhecimentos.
+
+  O projeto contou com desafios com relação à base de dados da Policia Rodoviária Federal (PRF) dada pelo cliente, uma vez que sua formatação e informações estavam com incoerências, necessitando convertê-los e compreendê-los como uma base problemática e portanto, não confiável. Além disso, a quantidade de arquivos trabalhos, visando uma análise de dez anos, dificultou o processo de limpeza e consequentemente, de criação dos dashboards e filtragem dos indicadores.
+
+  Enquanto Scrum Master, a gestão da equipe foi desafiadora. O time era compreensivo, mas a desatenção aos detalhes, a necessidade de uma constante direção e a ausência de membros específicos em determinados períodos no decorrer do desenvolvimento do projeto foram fatores para replanejamentos, chamadas de atenção particulares e tomada de decisões importantes, levando em conta a realidade de produção do grupo em comparação aos demais, a qualidade de suas entregas e questões individuais de cada integrante em desarmonia. Portanto, busquei uma abordagem amigável mas firme, de modo que fosse possível conciliar todas essas questões.
+
+  Como conclusão, aprendi que mesmo as idealizações mais modestas necessitam de atenção, que o acompanhamento a cada processo criado é relevante para interpretar o todo, contrastando com a experiência vivida no 1° semestre, em que me concentrei no entendimento singular de minha parte e que mesmo os integrantes mais habilidosos precisam de um constante cuidado. Portanto, direcionar uma equipe não está concentrado somente no dividir tarefas e esperar seus resultados, mas em acompanhar cada setor, esclarecer toda as divergências, compreender a sintonia da equipe, corrigir quando necessário e intervir em momentos críticos. Acima de tudo, um gestor de equipe deve ter em mente que nem sempre suas idealizações serão alcançadas, mas ter a desenvoltura precisa para redirecionar a equipe quando esses ruídos ocorrerem.
