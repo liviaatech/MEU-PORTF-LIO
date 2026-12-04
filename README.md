@@ -24,5 +24,11 @@
 
 ➜ Cliente: CADI e Secretaria de Desenvolvimento Econômico de São José dos Campos.
 
-➜ Problema/Pergunta: Compreender 
+➜ Problema/Pergunta: Compreender o comércio exterior e sei la tenho que ver mais depois.
+➜ Solução: Painel em Power BI com dashboards interativos que visualizam os maiores municipios paulistas.
+ ➜ Como **Team Member** de uma equipe de **oito integrantes**, estive responsável por:
+ - Preencher e atualizar o Minimum Viable Product (MVP) de todas as Sprints do projeto.
+ - Auxiliar na limpeza dos códigos da base de dados de importação e exportação.
+ - Revisão do relatório de cada sprint no Word.
+ - 
   
