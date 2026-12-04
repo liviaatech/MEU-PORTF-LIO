@@ -59,8 +59,12 @@
 
 > " Há variação significativa nos sinistros envolvendo veículos pesados por região do país?"
 
-➜ Solução: 
+➜ Solução: Desenvolvimento de uma ferramenta em Power BI contendo dashboards interativos que seja capaz de tornar os dados em gráficos mais claros, correlacionando as informações adquiridas, analisadas e descobertas 
 ➜ Como **Scrum Master** de uma equipe de **quatro integrantes**, estive responsável por:
- - Preencher e atualizar o Minimum Viable Product (MVP) de todas as Sprints do projeto.
- - Auxiliar na limpeza dos códigos da base de dados de importação e exportação.
- - Revisão do relatório de cada sprint no Word.
+ - Escrever todos os relatórios do desenvolvimento de todas as Sprints.
+ - Separar as tarefas de cada membro.
+ - Criação de todos as apresentações em slides do projeto.
+ - Criação, preenchimento e atualização dos MVPs das Sprint I e II.
+ - Acompanhamento e revisão do MVP da Sprint III.
+ - Acompnhamento, liderança e direcionamento de todas as fases e produções de todas as membros.
+ - Avaliação de cada integrante baseados nos critérios de proatividade, autonomia, colaboração e entrega de resultados.
