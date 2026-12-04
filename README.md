@@ -7,7 +7,7 @@
  
   Neste repositório, segue-se portanto a minha participação em todos os Projetos Integradores desenvolvidos no curso, com registros de minha função, o que foi desenvolvido e minhas experiências:
 
-  ![Descrição da foto](minha-foto.png)
+  ![ eu ](minha-foto.png)
 
 
   # PROJETOS INTEGRADORES
